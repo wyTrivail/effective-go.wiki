@@ -19,3 +19,5 @@ Welcome to the effective-go wiki!
 * Named result parameters: The names are not mandatory but they can make code shorter and clearer: they're documentation.
 
 * Map: To test for presence in the map without worrying about the actual value, you can use the blank identifier (_) in place of the usual variable for the value.
+
+* Sprintf: don't construct a String method by calling Sprintf in a way that will recur into your String method indefinitely.
