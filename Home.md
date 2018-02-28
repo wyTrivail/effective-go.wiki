@@ -16,4 +16,6 @@ Welcome to the effective-go wiki!
 
 * Switch: There is no automatic fall through, but cases can be presented in comma-separated lists. It's necessary to break out of a surrounding loop, not the switch, and in Go that can be accomplished by putting a label on the loop and "breaking" to that label.
 
+* Named result parameters: The names are not mandatory but they can make code shorter and clearer: they're documentation.
 
+* Map: To test for presence in the map without worrying about the actual value, you can use the blank identifier (_) in place of the usual variable for the value.
