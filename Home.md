@@ -1,7 +1,19 @@
 Welcome to the effective-go wiki!
 
-1. If every doc comment begins with the name of the item it describes, the output of godoc can usefully be run through grep
-2. packages are given lower case, single-word names; there should be no need for underscores or mixedCaps
-3. For instance, the buffered reader type in the bufio package is called Reader, not BufReader, because users see it as bufio.Reader, which is a clear, concise name.
-4. Getters: It's neither idiomatic nor necessary to put Get into the getter's name. A setter function, if needed, will likely be called SetXXX
-5. 
+* If every doc comment begins with the name of the item it describes, the output of godoc can usefully be run through grep
+
+* packages are given lower case, single-word names; there should be no need for underscores or mixedCaps
+
+* For instance, the buffered reader type in the bufio package is called Reader, not BufReader, because users see it as bufio.Reader, which is a clear, concise name.
+
+* Getters: It's neither idiomatic nor necessary to put Get into the getter's name. A setter function, if needed, will likely be called SetXXX
+
+* Interfaces: one-method interfaces are named by the method name plus an -er suffix
+
+* If: Mandatory braces encourage writing simple if statements on multiple lines
+
+* Range: For strings, the range does more work for you, breaking out individual Unicode code points by parsing the UTF-8
+
+* Switch: There is no automatic fall through, but cases can be presented in comma-separated lists. It's necessary to break out of a surrounding loop, not the switch, and in Go that can be accomplished by putting a label on the loop and "breaking" to that label.
+
+
