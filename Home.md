@@ -21,3 +21,5 @@ Welcome to the effective-go wiki!
 * Map: To test for presence in the map without worrying about the actual value, you can use the blank identifier (_) in place of the usual variable for the value.
 
 * Sprintf: don't construct a String method by calling Sprintf in a way that will recur into your String method indefinitely.
+
+* Init function: init is called after all the variable declarations in the package have evaluated their initializers, and those are evaluated only after all the imported packages have been initialized.
