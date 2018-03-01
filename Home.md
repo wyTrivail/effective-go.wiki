@@ -27,3 +27,7 @@ Welcome to the effective-go wiki!
 * Pointer: The rule about pointers vs. values for receivers is that value methods can be invoked on pointers and values, but pointer methods can only be invoked on pointers.
 
 * Blank identifier: To import the package only for its side effects, rename the package to the blank identifier.
+
+* Concurrency: Go is a concurrent language, not a parallel one, and not all parallelization problems fit Go's model.
+
+* Error: When feasible, error strings should identify their origin, such as by having a prefix naming the operation or package that generated the error. 
