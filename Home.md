@@ -23,3 +23,7 @@ Welcome to the effective-go wiki!
 * Sprintf: don't construct a String method by calling Sprintf in a way that will recur into your String method indefinitely.
 
 * Init function: init is called after all the variable declarations in the package have evaluated their initializers, and those are evaluated only after all the imported packages have been initialized.
+
+* Pointer: The rule about pointers vs. values for receivers is that value methods can be invoked on pointers and values, but pointer methods can only be invoked on pointers.
+
+* Blank identifier: To import the package only for its side effects, rename the package to the blank identifier.
